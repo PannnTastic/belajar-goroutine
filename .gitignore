@@ -1,0 +1,15 @@
+/.idea
+/atomic_test.go
+/channel_test.go
+/cond_test.go
+/display_test.go
+/gomaxprocs_test.go
+/goroutine_test.go
+/map_test.go
+/mutex_test.go
+/once_test.go
+/pool_test.go
+/race_condition_test.go
+/ticker_test.go
+/timer_test.go
+/waitgroup_test.go
